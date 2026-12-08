@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* Kinter's own type, as kinter.ai serves it (open CORS): Cardinal Fruit for headings, Instrument Sans for text.
+   Copies sit in /public as a fallback in case the hotlink is refused. */
+@font-face { font-family: "Cardinal"; src: url("https://www.kinter.ai/_next/static/media/cardinal_fruit_medium-s.p.2ctg14ws7j4l5.woff2") format("woff2"), url("/Cardinal.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Instrument"; src: url("https://www.kinter.ai/_next/static/media/4cf231d25563e07b-s.p.3uuun_-7zsf1g.woff2") format("woff2"), url("/InstrumentSans.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+/* tokens read off kinter.ai: oak #1f1b19 and #26211f surfaces, line #363230, paper #fcfaf8, accent lime #d9ff2f */
+@theme {
+  --color-oak: #1f1b19;
+  --color-bark: #26211f;
+  --color-line: #363230;
+  --color-paper: #fcfaf8;
+  --color-dust: #b8b2ad;
+  --color-mute: #8a837e;
+  --color-lime: #d9ff2f;
+  --font-sans: "Instrument", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Cardinal", "Palatino Linotype", serif;
+}
+
+html { background: var(--color-oak); color-scheme: dark; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { font-family: var(--font-sans); color: var(--color-paper); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+@layer base { h1, h2, h3 { text-wrap: balance; } }
+p { text-wrap: pretty; }
+.tnum { font-variant-numeric: tabular-nums; }
+::selection { background: var(--color-lime); color: var(--color-oak); }
+:focus-visible { outline: 3px solid var(--color-lime); outline-offset: 3px; border-radius: 8px; }
+@keyframes ticker { to { transform: translateX(-50%); } }
+.phone { border-radius: 38px; box-shadow: 0 0 0 9px #0b0a0a, 0 0 0 10px #3a3532, 0 50px 120px -40px rgba(217, 255, 47, .25); }
+.cta { background: var(--color-lime); color: var(--color-oak); }
+.cta:hover { background: var(--color-paper); }
+.grain { background-image: radial-gradient(rgba(252,250,248,.05) 1px, transparent 1px); background-size: 3px 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

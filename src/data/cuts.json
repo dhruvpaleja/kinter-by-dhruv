@@ -1,0 +1,195 @@
+{
+ "slack": {
+  "kicker": "Month-end close",
+  "head": "Your close agent asks you in Slack",
+  "end": "Agents do the work. You stay in control.",
+  "segs": [
+   {
+    "a": 49.12,
+    "b": 53.3,
+    "t0": 0,
+    "t1": 4.18,
+    "line": "When something needs you, your agent reaches out.",
+    "box": [
+     0.2578,
+     0.1231,
+     0.4688,
+     0.6241
+    ]
+   },
+   {
+    "a": 53.3,
+    "b": 57.3,
+    "t0": 4.18,
+    "t1": 8.18,
+    "line": "Answer in the workspace, or keep it moving in Slack.",
+    "box": [
+     0.3438,
+     0.0861,
+     0.4688,
+     0.6241
+    ]
+   },
+   {
+    "a": 59.6,
+    "b": 62.9,
+    "t0": 8.18,
+    "t1": 11.48,
+    "line": "A separate auditor agent spot checks the work.",
+    "box": [
+     0.2656,
+     0.1324,
+     0.4688,
+     0.6241
+    ]
+   },
+   {
+    "a": 65.9,
+    "b": 68.8,
+    "t0": 11.48,
+    "t1": 14.38,
+    "line": "Your team reviews and signs off.",
+    "box": [
+     0.2656,
+     0.1231,
+     0.4688,
+     0.6241
+    ]
+   },
+   {
+    "a": 72.9,
+    "b": 76.4,
+    "t0": 14.38,
+    "t1": 17.88,
+    "line": "Or just ask what's still open, right where you work.",
+    "box": [
+     0.349,
+     0.1296,
+     0.5,
+     0.6667
+    ]
+   }
+  ],
+  "len": 20.5
+ },
+ "setup": {
+  "kicker": "Close checklist",
+  "head": "Set up a close task once. It runs every month.",
+  "end": "From accruals to treasury.",
+  "segs": [
+   {
+    "a": 8.8,
+    "b": 10.2,
+    "t0": 0,
+    "t1": 1.4,
+    "line": "Start with your checklist.",
+    "box": [
+     0.125,
+     0.0,
+     0.75,
+     1.0
+    ]
+   },
+   {
+    "a": 13.9,
+    "b": 16.7,
+    "t0": 1.4,
+    "t1": 4.2,
+    "line": "Add a task and describe the work.",
+    "box": [
+     0.1927,
+     0.2407,
+     0.5,
+     0.6667
+    ]
+   },
+   {
+    "a": 19.8,
+    "b": 23.2,
+    "t0": 4.2,
+    "t1": 7.6,
+    "line": "Kinter drafts a plan. You make it yours.",
+    "box": [
+     0.212,
+     0.0,
+     0.576,
+     0.7685
+    ]
+   },
+   {
+    "a": 27.2,
+    "b": 31.3,
+    "t0": 7.6,
+    "t1": 11.7,
+    "line": "Set it up once. It runs on schedule every month.",
+    "box": [
+     0.2448,
+     0.1944,
+     0.5,
+     0.6667
+    ]
+   }
+  ],
+  "len": 14.3
+ },
+ "proof": {
+  "kicker": "Expense accrual",
+  "head": "Every number, linked to its proof",
+  "end": "The close, done ahead of deadline.",
+  "segs": [
+   {
+    "a": 32.9,
+    "b": 36.8,
+    "t0": 0,
+    "t1": 3.9,
+    "line": "It works on top of your ERP and the tools you already use.",
+    "box": [
+     0.212,
+     0.1157,
+     0.576,
+     0.7685
+    ]
+   },
+   {
+    "a": 38.0,
+    "b": 40.2,
+    "t0": 3.9,
+    "t1": 6.1,
+    "line": "Your agent prepares the work papers",
+    "box": [
+     0.1797,
+     0.0741,
+     0.625,
+     0.8333
+    ]
+   },
+   {
+    "a": 43.5,
+    "b": 46.4,
+    "t0": 6.1,
+    "t1": 9.0,
+    "line": "and connects each question to its evidence.",
+    "box": [
+     0.1948,
+     0.1213,
+     0.6521,
+     0.8685
+    ]
+   },
+   {
+    "a": 83.0,
+    "b": 89.2,
+    "t0": 9.0,
+    "t1": 15.2,
+    "line": "Every document organized in the vault. Every action in the audit trail.",
+    "box": [
+     0.174,
+     0.0657,
+     0.6521,
+     0.8685
+    ]
+   }
+  ],
+  "len": 17.8
+ }
+}
